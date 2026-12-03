@@ -1,0 +1,35 @@
+# 아침브리핑 기사 수집 (2026-12-04): 평일 아침 feeds.json 을 만들어 이 저장소에 올린다.
+# 아침브리핑 예약작업(평일 07:40)은 고정 주소를 직접 열지 않고 이 파일을 읽는다 → 승인 요청 없음.
+# GitHub 예약 실행은 10~20분 늦을 수 있어 07:00 과 07:25 두 번 돌린다(두 번째가 최신으로 덮어씀).
+name: collect feeds
+
+on:
+  schedule:
+    - cron: '0 22 * * 0-4'    # 한국시간 월~금 07:00
+    - cron: '25 22 * * 0-4'   # 한국시간 월~금 07:25
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-feeds
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: 기사·날씨 수집
+        run: node collect.js
+      - name: feeds.json 올리기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feeds.json
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git commit -m "기사 수집 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
