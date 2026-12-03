@@ -7,7 +7,9 @@
 const fs = require('fs');
 
 const UA = 'hulos-brief-collector/1.0 (+https://github.com/songdh210807/hulos-brief)';
-const bing = q => 'https://www.bing.com/news/search?q=' + encodeURIComponent(q).replace(/%20/g, '+') + '&format=rss';
+// 빙: GitHub(미국 서버)에서도 한국 기사가 최신순으로 오도록 시장·정렬을 지정한다
+const bing = q => 'https://www.bing.com/news/search?q=' + encodeURIComponent(q).replace(/%20/g, '+') +
+  '&format=rss&mkt=ko-KR&cc=KR&setlang=ko-KR&qft=' + encodeURIComponent('sortbydate="1"');
 
 // group: car(자동차 매체) · car-issue(빙 이슈 키워드) · car-partner(빙 협력사) · car-parts(빙 부품사·배터리) · news(종합)
 const SOURCES = [
