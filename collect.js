@@ -77,6 +77,7 @@ function parseRss(xml, src) {
     let link = clean(tag(block, 'link'));
     const m = link.match(/[?&]url=([^&]+)/);              // 빙: 클릭 추적 주소 → 실제 기사 주소
     if (m && /bing\.com/i.test(link)) link = decodeURIComponent(m[1]);
+    link = link.replace(/^http:\/\//i, 'https://');     // 브리핑의 WebFetch 는 https 로 바꿔 열므로 처음부터 https 로 적는다
     const media = clean(tag(block, 'News:Source'));
     out.push({ title: clean(tag(block, 'title')), link, published: parseDate(clean(tag(block, 'pubDate')) || clean(tag(block, 'dc:date'))),
       media: media || '', summary: cut(clean(tag(block, 'description')), SUMMARY_LEN) });
