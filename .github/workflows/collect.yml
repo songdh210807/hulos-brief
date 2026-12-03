@@ -8,6 +8,9 @@ on:
     - cron: '0 22 * * 0-4'    # 한국시간 월~금 07:00
     - cron: '25 22 * * 0-4'   # 한국시간 월~금 07:25
   workflow_dispatch:
+  push:                        # 수집기 코드를 고쳐 올리면 한 번 시험 실행
+    branches: [main]
+    paths: ['collect.js', '.github/workflows/collect.yml']
 
 permissions:
   contents: write
