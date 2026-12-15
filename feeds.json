@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16 00:58 KST",
+ "generated_at": "2026-12-16 01:07 KST",
  "since": "2026-12-15 07:00 KST",
  "note": "아침브리핑 기사 후보. 고정 주소를 직접 열지 말고 이 파일을 쓴다. 기사 본문은 items 의 link 만 연다.",
  "sources": [
@@ -271,7 +271,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do",
    "ok": true,
    "count": 40,
-   "newest": "2026-12-16 00:53",
+   "newest": "2026-12-16 01:04",
    "error": ""
   },
   {
@@ -280,7 +280,7 @@
    "url": "https://www.newsis.com/RSS/sokbo.xml",
    "ok": true,
    "count": 40,
-   "newest": "2026-12-16 00:46",
+   "newest": "2026-12-16 01:05",
    "error": ""
   },
   {
@@ -298,7 +298,7 @@
    "url": "https://news.daum.net/politics",
    "ok": true,
    "count": 40,
-   "newest": "2026-12-16 00:57",
+   "newest": "2026-12-16 01:05",
    "error": ""
   },
   {
@@ -307,7 +307,7 @@
    "url": "https://news.daum.net/economic",
    "ok": true,
    "count": 40,
-   "newest": "2026-12-16 00:58",
+   "newest": "2026-12-16 01:06",
    "error": ""
   },
   {
@@ -316,7 +316,7 @@
    "url": "https://news.daum.net/society",
    "ok": true,
    "count": 40,
-   "newest": "2026-12-16 00:57",
+   "newest": "2026-12-16 01:05",
    "error": ""
   },
   {
@@ -325,7 +325,7 @@
    "url": "https://news.daum.net/foreign",
    "ok": true,
    "count": 40,
-   "newest": "2026-12-16 00:58",
+   "newest": "2026-12-16 01:07",
    "error": ""
   }
  ],
@@ -411,9 +411,19 @@
   ]
  },
  "items": [
-  {"group":"news","source":"다음 국제","title":"방미 김정관 \"76억달러 추가 투자금 요구, 타당성 논의할것\"","link":"https://v.daum.net/v/20261216005808104","published":"2026-12-16 00:58","media":"","summary":""},
+  {"group":"news","source":"뉴시스 속보","title":"[마이애미 G20]트럼프 \"시진핑은 강력한 지도자…끔찍한 사람 아냐\"","link":"https://www.newsis.com/view/NISX20261216_0003910470","published":"2026-12-16 01:05","media":"","summary":"[서울=뉴시스] 이재우 기자 = 도널드 트럼프 미국 대통령은 15일(현지시간) 시진핑 중국 국가주석을 '강력…"},
+  {"group":"news","source":"다음 정치","title":"김정관, 美 76억불 추가 투자금 납입 요구에 \"타당성 논의\"","link":"https://v.daum.net/v/20261216010505147","published":"2026-12-16 01:05","media":"","summary":""},
+  {"group":"news","source":"SBS 속보","title":"올영백 들고 무신사 오픈런…소비자는 \"오히려 좋아\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894494","published":"2026-12-16 01:04","media":"","summary":"갈수록 커지는 화장품과 미용용품 시장을 놓고, 국내에선 보기 드물었던 기업 간 경쟁이 벌어지고 있습니다. 고…"},
+  {"group":"news","source":"다음 정치","title":"이 대통령, G20 이틀째 일정 소화…‘에너지 풍요’·‘혁신’ 주제 논의","link":"https://v.daum.net/v/20261216010234136","published":"2026-12-16 01:02","media":"","summary":""},
+  {"group":"news","source":"다음 정치","title":"국민의힘, ‘조희대 탄핵 반대’ 보고대회·피켓시위 이어가…여론전 총력","link":"https://v.daum.net/v/20261216010232135","published":"2026-12-16 01:02","media":"","summary":""},
+  {"group":"news","source":"다음 정치","title":"김민석, 오늘 오후 청년주택 현장 방문…오전엔 전북 어린이집에서 최고위","link":"https://v.daum.net/v/20261216010230134","published":"2026-12-16 01:02","media":"","summary":""},
+  {"group":"news","source":"뉴시스 속보","title":"\"전기장판 켠채 잠들었는데\"…피부에 괴사, 무슨일?","link":"https://www.newsis.com/view/NISX20261215_0003910265","published":"2026-12-16 01:01","media":"","summary":"[서울=뉴시스]송종호 기자 = 겨울철 추위를 피하기 위해 전기장판을 켜고 잠들었다가 자칫 피부 조직이 괴사하…"},
+  {"group":"news","source":"뉴시스 속보","title":"지팡이 짚고 힘겹게 치킨 배달…美 79세 노인에 쏟아진 온정","link":"https://www.newsis.com/view/NISX20261215_0003909799","published":"2026-12-16 01:00","media":"","summary":"[서울=뉴시스]진민아 인턴 기자 = 미국에서 생계를 위해 지팡이를 짚고 배달 일을 하던 79세 노인에게 1억…"},
+  {"group":"news","source":"다음 정치","title":"‘모두의 AI’ 성능 논란에 李대통령, “잘 키운 모두아이, 열 끌로드 안 부럽다”","link":"https://v.daum.net/v/20261216005801100","published":"2026-12-16 00:58","media":"","summary":""},
   {"group":"news","source":"다음 정치","title":"합참의장 후보자 “전작권 전환 대비해 연합지휘구조 검토 필요”","link":"https://v.daum.net/v/20261216005722095","published":"2026-12-16 00:57","media":"","summary":""},
   {"group":"news","source":"다음 사회","title":"2030 ‘조용한 분노’ 끓어오르다","link":"https://v.daum.net/v/20261216005732098","published":"2026-12-16 00:57","media":"","summary":""},
+  {"group":"news","source":"SBS 속보","title":"[날씨] 오늘 전국 비·눈…강원 산지 최대 15cm 폭설","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894669","published":"2026-12-16 00:56","media":"","summary":"오늘과 내일 오전 사이에 전국에 비가 내리겠습니다.비는 오늘 오전에 남서쪽부터 시작돼 오후가 되면 전국으로 …"},
+  {"group":"news","source":"뉴시스 속보","title":"방미 김정관 \"76억달러 추가 투자금 요구, 타당성 논의할것\"","link":"https://www.newsis.com/view/NISX20261216_0003910468","published":"2026-12-16 00:56","media":"","summary":"[워싱턴=뉴시스] 이윤희 특파원 = 김정관 산업통상부(산업부) 장관이 15일(현지 시간) 미국에 도착, 대미…"},
   {"group":"news","source":"다음 정치","title":"李대통령 “잘 키운 ‘모두의 AI’, 열 끌로드 안 부럽다”","link":"https://v.daum.net/v/20261216005630077","published":"2026-12-16 00:56","media":"","summary":""},
   {"group":"news","source":"다음 국제","title":"관세·우크라전·AI 규제… G20, 생중계 내내 난타전","link":"https://v.daum.net/v/20261216005630078","published":"2026-12-16 00:56","media":"","summary":""},
   {"group":"news","source":"다음 사회","title":"법무부, 박상용 검사직 박탈… 李 공소취소 수순","link":"https://v.daum.net/v/20261216005523068","published":"2026-12-16 00:55","media":"","summary":""},
@@ -445,15 +455,11 @@
   {"group":"news","source":"다음 국제","title":"러 제재 한목소리 EU, 러 관광객 입국 금지 놓고는 쪼개졌다","link":"https://v.daum.net/v/20261216004525000","published":"2026-12-16 00:45","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"\"KTX 13D 예매했는데 13열이 아예 없어요\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894665","published":"2026-12-16 00:44","media":"","summary":"좌석을 미리 예매하고 KTX를 타러 왔는데 예매한 좌석이 아예 없었다는 제보가 들어왔습니다.두 달 전에도 비…"},
   {"group":"news","source":"다음 국제","title":"최가온 위협하는 15세 中 ‘천재 보더’","link":"https://v.daum.net/v/20261216004440988","published":"2026-12-16 00:44","media":"","summary":""},
-  {"group":"news","source":"다음 정치","title":"'여고생 살해' 장윤기에 또 사형 구형...\"무기징역은 너무 가볍다\"","link":"https://v.daum.net/v/20261216004308979","published":"2026-12-16 00:43","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"'대북송금 수사' 박상용 검사 면직…\"법치 짓밟아\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894664","published":"2026-12-16 00:42","media":"","summary":"쌍방울 대북 송금 수사와 관련해 자백 강요 등 비위 의혹이 제기된 박상용 검사에게 법무부 징계위원회가 면직 …"},
-  {"group":"news","source":"다음 정치","title":"시진핑, G20서 생수 대신 '보온병' 눈길…트럼프는 연신 꾸벅","link":"https://v.daum.net/v/20261216004042957","published":"2026-12-16 00:40","media":"","summary":""},
   {"group":"news","source":"다음 경제","title":"나주시, 노인일자리 4737명 모집","link":"https://v.daum.net/v/20261216004003952","published":"2026-12-16 00:40","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"차량 8대 연쇄추돌 1명 사망…\"브레이크 안 들어\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894663","published":"2026-12-16 00:39","media":"","summary":"어제 낮 서울 도심에서 차량 8대가 잇따라 부딪혀 오토바이 운전자가 숨지는 사고가 발생했습니다. 시내버스가 …"},
-  {"group":"news","source":"다음 정치","title":"오세훈 \"野 광역단체장 4명, 조희대 탄핵 반대 공동 입장 조율 중","link":"https://v.daum.net/v/20261216003921949","published":"2026-12-16 00:39","media":"","summary":""},
   {"group":"news","source":"다음 사회","title":"[이도경의 에듀 서치] ‘5지선다형’ 유통기한, 새 입시제도보다 불신 걷어내야 끝난다","link":"https://v.daum.net/v/20261216003905947","published":"2026-12-16 00:39","media":"","summary":""},
   {"group":"news","source":"다음 경제","title":"“GTX-D 실현성 가장 높아”… 개통 땐 부천~강남 18분","link":"https://v.daum.net/v/20261216003837936","published":"2026-12-16 00:38","media":"","summary":""},
-  {"group":"news","source":"다음 정치","title":"李대통령 \"모두의 AI, 사랑으로 키워야…열 끌로드 안부럽다\"","link":"https://v.daum.net/v/20261216003727932","published":"2026-12-16 00:37","media":"","summary":""},
   {"group":"news","source":"다음 사회","title":"울산 부유식해상풍력 추진단 발족 \"초기 위험 분담, 한곳이라도 완공 급선무\"","link":"https://v.daum.net/v/20261216003717928","published":"2026-12-16 00:37","media":"","summary":""},
   {"group":"news","source":"다음 사회","title":"울산 중구 GB도로 확장사업 4년째 감감 무소식","link":"https://v.daum.net/v/20261216003708927","published":"2026-12-16 00:37","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"외신에도 적극 해명…\"들을수록 정치 보복 같아\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894662","published":"2026-12-16 00:36","media":"","summary":"우려를 표한 유엔특별보고관에 이어 국제 여론도 탄핵에 비판 조짐을 보이자 민주당이 직접 해명에 나섰습니다.외…"},
@@ -477,9 +483,8 @@
   {"group":"news","source":"다음 경제","title":"1년 만에 14억 뛰었다…“대체 누구 집이길래” 327억짜리 주택 어디?","link":"https://v.daum.net/v/20261216003203803","published":"2026-12-16 00:32","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"고발됐는데 수사기관 지휘…이해충돌·신뢰 우려","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894660","published":"2026-12-16 00:30","media":"","summary":"임명 반대 여론이 더 높았던 만큼 한 장관의 일거수일투족에 국민 시선이 더 쏠릴 수밖에 없습니다.앞으로 한 …"},
   {"group":"news","source":"다음 정치","title":"‘남대문 시장 잘나가더니’…G20서 남대문 팔찌 착용한 김혜경 여사","link":"https://v.daum.net/v/20261216003002784","published":"2026-12-16 00:30","media":"","summary":""},
-  {"group":"news","source":"다음 정치","title":"김혜경 여사 G20 패션이 2억5000만원?…알고 보니 5만원 구두에 남대문 팔찌","link":"https://v.daum.net/v/20261216002850781","published":"2026-12-16 00:28","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"취임식 없이 장관 업무 시작…\"성과로 보답할 것\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894659","published":"2026-12-16 00:27","media":"","summary":"한준호 행정안전부 장관이 취임식 없이 곧바로 공식 일정을 시작했습니다. 한 장관은 무거운 책임감을 느낀다고 …"},
-  {"group":"news","source":"다음 국제","title":"[마이애미 G20]경제 살리려 中 손잡는 英…\"美 견제는 변수\"","link":"https://v.daum.net/v/20261216002526777","published":"2026-12-16 00:25","media":"","summary":""},
+  {"group":"news","source":"다음 정치","title":"[마이애미 G20]경제 살리려 中 손잡는 英…\"美 견제는 변수\"","link":"https://v.daum.net/v/20261216002526777","published":"2026-12-16 00:25","media":"","summary":""},
   {"group":"news","source":"뉴시스 속보","title":"[마이애미 G20]경제 살리려 中 손잡는 英…\"美 견제는 변수\"","link":"https://www.newsis.com/view/NISX20261215_0003910445","published":"2026-12-16 00:24","media":"","summary":"[서울=뉴시스] 최홍 기자 = 주요 20개국(G20) 정상회의를 계기로 경제 활성화를 기대하며 중국과 관계 …"},
   {"group":"news","source":"다음 국제","title":"푸틴이 돌아왔다…‘G19’ 외쳤던 젤렌스키의 비참함, 달라진 세계 [권윤희의 월드뷰]","link":"https://v.daum.net/v/20261216002332766","published":"2026-12-16 00:23","media":"","summary":""},
   {"group":"news","source":"다음 국제","title":"테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의 개장전 요것만]","link":"https://v.daum.net/v/20261216002325765","published":"2026-12-16 00:23","media":"","summary":""},
@@ -547,10 +552,6 @@
   {"group":"news","source":"뉴시스 속보","title":"'연개소문' 장혁, 논현동 빌딩 286억 대박…비결은 '용적률'","link":"https://www.newsis.com/view/NISX20261215_0003909672","published":"2026-12-16 00:00","media":"","summary":"[서울=뉴시스] 김종민 기자 = 최근 드라마 '문무'에서 연개소문 역할로 다시 주목받고 있는 배우 장혁이 1…"},
   {"group":"news","source":"뉴시스 속보","title":"대기업 임원 1년 만에 옷 벗은 50대…\"개인택시 하려니 어머니·아내 반대\"","link":"https://www.newsis.com/view/NISX20261215_0003909056","published":"2026-12-16 00:00","media":"","summary":"[서울=뉴시스]허준희 인턴 기자 = 대기업 임원으로 승진한 지 1년여 만에 퇴직한 직장인이 제2의 직업을 두…"},
   {"group":"news","source":"뉴시스 속보","title":"아내 제안으로 쓴 '외도 묵인 합의서' 믿었다가 낭패…남편, 이혼 소송 가능할까","link":"https://www.newsis.com/view/NISX20261215_0003909207","published":"2026-12-16 00:00","media":"","summary":"[서울=뉴시스]강주연 인턴 기자 = 다른 이성을 만나도 문제 삼지 않겠다는 합의서를 먼저 제안한 아내가 남편…"},
-  {"group":"news","source":"뉴시스 속보","title":"\"17번 연속 금리 올릴 때도 금값 40% 상승\"…전문가가 짚은 반전 공식","link":"https://www.newsis.com/view/NISX20261215_0003909059","published":"2026-12-16 00:00","media":"","summary":"[서울=뉴시스]장인혜 인턴 기자 = 금리를 올리면 금값이 떨어진다고 생각하기 쉽지만, 물가가 계속 올라 금리…"},
-  {"group":"news","source":"뉴시스 속보","title":"'400억 공제' 보고 미국행 저울질?…\"한국에 남긴 월세·금융자산도 美 신고 대상\"","link":"https://www.newsis.com/view/NISX20261215_0003909011","published":"2026-12-16 00:00","media":"","summary":"[서울=뉴시스]장인혜 인턴 기자 = 한국의 높은 상속세 부담을 줄이고 달러 자산으로 재산을 분산하려는 목적이…"},
-  {"group":"news","source":"뉴시스 속보","title":"\"베이비붐 은퇴에 AI 충격까지…사두면 오르던 부동산 시대 끝났다\"","link":"https://www.newsis.com/view/NISX20261215_0003908970","published":"2026-12-16 00:00","media":"","summary":"[서울=뉴시스]이준형 인턴 기자 = 베이비붐 세대의 은퇴와 인공지능(AI) 기술 확산에 따른 노동 구조 변화…"},
-  {"group":"news","source":"뉴시스 속보","title":"송혜교 한남동 빌딩 5년 만에 71억원 뛰었다…시세 266억원 추산","link":"https://www.newsis.com/view/NISX20261215_0003908925","published":"2026-12-16 00:00","media":"","summary":"[서울=뉴시스] 김종민 기자 = 배우 송혜교가 2021년 195억원에 매입한 서울 용산구 한남동 빌딩의 현재…"},
   {"group":"news","source":"한국경제 전체","title":"[오늘의 운세] 오늘 뭐 먹지?…12월 16일 띠별 추천 점심메뉴","link":"https://www.hankyung.com/article/2026120727387","published":"2026-12-16 00:00","media":"","summary":""},
   {"group":"news","source":"한국경제 전체","title":"[오늘의 운세] 2026년 12월 16일 오행별 행운의 컬러","link":"https://www.hankyung.com/article/2026120728317","published":"2026-12-16 00:00","media":"","summary":""},
   {"group":"news","source":"한국경제 전체","title":"[오늘의 운세] 12월 16일 띠별 운세","link":"https://www.hankyung.com/article/2026120728087","published":"2026-12-16 00:00","media":"","summary":""},
@@ -559,8 +560,7 @@
   {"group":"car","source":"에너지경제","title":"트럼프 안방서 ‘反트럼프 연대’…캐나다·멕시코·브라질 뭉친다","link":"https://www.ekn.kr/web/view.php?key=20261216020373806","published":"2026-12-16","media":"","summary":""},
   {"group":"news","source":"다음 국제","title":"CBS \"中 핵무기 설계기관까지 엔비디아 칩 노렸다\"…조달 시도 304건","link":"https://v.daum.net/v/20261215235905296","published":"2026-12-15 23:59","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"EU, 세르비아 폭발에 '시민 보호 메커니즘' 발동…\"유럽의 연대\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894652","published":"2026-12-15 23:57","media":"","summary":"▲ 상공에서 촬영한 세르비아 폭발물 공장 연쇄 폭발 현장유럽연합 집행위원장과 EU 확대 담당 집행위원이 오는…"},
-  {"group":"news","source":"SBS 속보","title":"'10억 체납' 유튜버도 걸렸다…숨긴 사치품 10억 상당","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894492","published":"2026-12-15 23:56","media":"","summary":"국세청이 고액 체납자 단속에 나섰습니다. 세금은 수억 원씩 안 내고 있었지만, 집에는 현금다발과 비싼 가방까…"},
-  {"group":"news","source":"다음 정치","title":"러-우크라, 개전 후 최대 규모 포로 교환 착수…첫날 1000명 교환(종합2보)","link":"https://v.daum.net/v/20261215234850256","published":"2026-12-15 23:48","media":"","summary":""},
+  {"group":"news","source":"다음 국제","title":"러-우크라, 개전 후 최대 규모 포로 교환 착수…첫날 1000명 교환(종합2보)","link":"https://v.daum.net/v/20261215234850256","published":"2026-12-15 23:48","media":"","summary":""},
   {"group":"news","source":"다음 사회","title":"치료 목표가 달라진다…패러다임 바꾸는 신약·복합제","link":"https://v.daum.net/v/20261215234741247","published":"2026-12-15 23:47","media":"","summary":""},
   {"group":"news","source":"다음 정치","title":"지난해 재산 1257억 신고한 안철수…1년 만에 5000억 돌파했다","link":"https://v.daum.net/v/20261215233322169","published":"2026-12-15 23:33","media":"","summary":""},
   {"group":"news","source":"다음 사회","title":"“한국인들 너무 안 마신다”…WHO 권장량 한참 못 미치는 ‘물 섭취량’ 어쩌나","link":"https://v.daum.net/v/20261215233200157","published":"2026-12-15 23:32","media":"","summary":""},
@@ -585,7 +585,6 @@
   {"group":"news","source":"다음 국제","title":"EU 칼라스, 이스라엘 새 정부와 첫 회동…\"관계를 새로운 토대 위에\"","link":"https://v.daum.net/v/20261215222100556","published":"2026-12-15 22:21","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"EU 칼라스, 이스라엘 새 정부와 첫 회동…\"관계를 새로운 토대 위에\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894626","published":"2026-12-15 22:18","media":"","summary":"▲ 야이르 라피드 이스라엘 외무장관 외교안보 고위대표가 15일 예루살렘에서 회담을 마친 뒤 악수하고 있다.가…"},
   {"group":"news","source":"SBS 속보","title":"중국 국방부 \"미국, 타이완 위해 자기 이익 희생할 리 없어\"…G20 미중 만남 와중","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894625","published":"2026-12-15 22:16","media":"","summary":"▲ 14일 정상회의장에서 만난 미중 정상주요 20개국 정상회의를 계기로 미·중 정상 간 만남이 진행되는 가운…"},
-  {"group":"news","source":"SBS 속보","title":"올영백 들고 무신사 오픈런…소비자는 \"오히려 좋아\"","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894494","published":"2026-12-15 22:12","media":"","summary":"갈수록 커지는 화장품과 미용용품 시장을 놓고, 국내에선 보기 드물었던 기업 간 경쟁이 벌어지고 있습니다. 고…"},
   {"group":"news","source":"SBS 속보","title":"부모 같은 스승이 추행…\"성범죄 더 있다\" 국악계 폭로","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894493","published":"2026-12-15 22:12","media":"","summary":"국악계 성범죄 피해가 수면 위로 드러나면서 그 파문이 커지고 있습니다. 유명 명인도 연루됐다는 주장이 추가로…"},
   {"group":"news","source":"한국경제 전체","title":"'여기가 정말 청계천이야?'…서울 한복판에 펼쳐진 풍경","link":"https://www.hankyung.com/article/202612152003i","published":"2026-12-15 22:12","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"클로징","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894511","published":"2026-12-15 22:11","media":"","summary":"8시 뉴스 마칩니다.시청해 주신 여러분 고맙습니다."},
@@ -615,7 +614,6 @@
   {"group":"news","source":"다음 경제","title":"\"금리 올리긴 했지만\" 금통위, 고심의 흔적…추가 인상의 조건은","link":"https://v.daum.net/v/20261215212630913","published":"2026-12-15 21:26","media":"","summary":""},
   {"group":"news","source":"다음 정치","title":"순천시청 공직자 등 지역사회, 순천대 의대·대학병원 설립 모금 확산","link":"https://v.daum.net/v/20261215212432897","published":"2026-12-15 21:24","media":"","summary":""},
   {"group":"news","source":"한국경제 전체","title":"무더위 지친 순록에게 맥주 먹인 정치인…동물단체 \"무책임한 행동\"","link":"https://www.hankyung.com/article/2026121521857","published":"2026-12-15 21:20","media":"","summary":""},
-  {"group":"news","source":"다음 국제","title":"세계 분열 생중계한 ‘트럼프 쇼’","link":"https://v.daum.net/v/20261215212030806","published":"2026-12-15 21:20","media":"","summary":""},
   {"group":"news","source":"SBS 속보","title":"커리, 38세에도 굳건…'통산 79번째 40득점'","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894508","published":"2026-12-15 21:18","media":"","summary":"농구 역사상 최고 슈터 스테픈 커리의 감각은 38살에도 전성기 그대로입니다. 오늘도 여러 번 묘기를 연출하며…"},
   {"group":"news","source":"SBS 속보","title":"더 빨라지고 더 강해진…'업그레이드' 신지아","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894507","published":"2026-12-15 21:18","media":"","summary":"피겨 간판 신지아 선수가 지난달 생애 첫 그랑프리 금메달에 꿈의 220점을 돌파했는데요. 시니어 데뷔 후 긴…"},
   {"group":"news","source":"SBS 속보","title":"'불멸의 투혼' 최동원, 야구인 첫 '스포츠 영웅' 헌액","link":"https://news.sbs.co.kr/news/endPage.do?news_id=N1008894506","published":"2026-12-15 21:17","media":"","summary":"불멸의 투혼으로 프로야구 롯데의 사상 첫 우승을 이끌었던 고 최동원 감독이 대한민국 스포츠 영웅에 헌액됐습니…"},
@@ -767,6 +765,7 @@
   {"group":"car-parts","source":"빙 · SK온","title":"[새로 나온 책] '사는 곳'과 '사는 법'의 재발견","link":"https://www.msn.com/ko-kr/news/other/%EC%83%88%EB%A1%9C-%EB%82%98%EC%98%A8-%EC%B1%85-%EC%82%AC%EB%8A%94-%EA%B3%B3%EA%B3%BC-%EC%82%AC%EB%8A%94-%EB%B2%95%EC%9D%98-%EC%9E%AC%EB%B0%9C%EA%B2%AC/ar-AA2jAGUD","published":"2026-12-15 10:04","media":"OBS경인TV on MSN","summary":"【앵커】치솟는 집값과 치열한 경쟁 앞에서 우리가 마주한 현실을 짚어보는 책이 나왔습니다.우리 시대의 불안과 불평등을 날카롭게 들여다봅니다.새로 나온 책입니다.【리포터】대도시의 비싼 집값과 치열한 경쟁을 피해 최저주거…"},
   {"group":"car-parts","source":"빙 · 에코프로","title":"에코프로, 사회복지공동모금회에 성금 기탁으로 연말 나눔 실천","link":"https://www.ngonews.kr/news/articleView.html?idxno=246140","published":"2026-12-15 10:00","media":"한국NGO신문","summary":"에코프로는 15일 \"연말을 맞아 지역사회의 소외된 이웃을 위해 임직원 급여 1% 나눔 캠페인인 에코나눔더하기를 통해 마련한 성금 약 1억 4600만 원을 사회복지공동모금회에 기탁했다\"고 밝혔다."},
   {"group":"car-partner","source":"빙 · 모트라스","title":"모트렉스-닷, 로보택시 IVI 솔루션 사업화 MOU","link":"https://www.fnnews.com/news/202612150846512461","published":"2026-12-15 09:46","media":"파이낸셜뉴스","summary":"김경택 기자 = 모빌리티 솔루션 전문기업 모트렉스는 접근성 기술 전문기업 '닷'과 로보택시용 차량 인포테인먼트(IVI) 솔루션 'GAM(Greater Accessible Mobility)'의 사업화 협력을 위한 업무…"},
+  {"group":"news","source":"다음 국제","title":"량제차이 살해 용의자 심리 법원서 시위 중 연행되는 여성","link":"https://v.daum.net/v/20261215093707681","published":"2026-12-15 09:37","media":"","summary":""},
   {"group":"car","source":"오토헤럴드","title":"\"기본형보다 60% 비싸다\" 테슬라, '모델 Y L' 美 판매 가격 기습 인상","link":"https://www.autoherald.co.kr/news/articleView.html?idxno=62522","published":"2026-12-15 09:25","media":"","summary":"테슬라가 미국에서 6인승 전기 SUV '모델 Y L'의 판매가격을 인상했다.(테슬라) [오토헤럴드 김훈기 기자] 글로벌 전기차 시장에서 주요 완성차 업체들이 가격 인하와 구매 혜택 확대를 통해 판매 경쟁력을 확보하는…"},
   {"group":"car-issue","source":"빙 · 현대차 노조","title":"현대차 노조, 방송 조작 주장하며 사내 방송장비 훼손","link":"https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%BC%EB%B0%98/%ED%98%84%EB%8C%80%EC%B0%A8-%EB%85%B8%EC%A1%B0-%EB%B0%A9%EC%86%A1-%EC%A1%B0%EC%9E%91-%EC%A3%BC%EC%9E%A5%ED%95%98%EB%A9%B0-%EC%82%AC%EB%82%B4-%EB%B0%A9%EC%86%A1%EC%9E%A5%EB%B9%84-%ED%9B%BC%EC%86%90/ar-AA2jzPO5","published":"2026-12-15 09:22","media":"시대신문 on MSN","summary":"현대자동차 노동조합이 사측의 노조 방송 개입을 주장하며 사내 방송국 장비를 훼손했다. 기아와 현대차 직원 간 선물 지급 형평성을 둘러싼 갈등이 방송 송출 문제로 번졌다.전국금속노동조합 현대자동차지부는 15일 소식지를…"},
   {"group":"car-partner","source":"빙 · 서연이화","title":"한화, 새 시즌 코치진 구성 마무리… 퓨처스팀까지 보직 확정","link":"https://www.ggilbo.com/news/articleView.html?idxno=1198810","published":"2026-12-15 09:20","media":"금강일보","summary":"프로야구 한화 이글스가 2027시즌 코치진 구성을 마무리했다고 지난 9일 밝혔다.강인권 수석코치가 류지현 감독을 보좌하며, 1군 투수 파트는 김광삼 투수코치와 정우람 불펜코치가 맡는다. 타격 파트는 김강 타격코치와 …"},
