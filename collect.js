@@ -27,6 +27,19 @@ const SOURCES = [
   { group: 'news', name: 'SBS 속보', type: 'rss', url: 'https://news.sbs.co.kr/news/newsflashRssFeed.do' },
   { group: 'news', name: '뉴시스 속보', type: 'rss', url: 'https://www.newsis.com/RSS/sokbo.xml' },
   { group: 'news', name: '한국경제 전체', type: 'rss', url: 'https://www.hankyung.com/feed/all-news' },
+  // 2026-12-28 추가(범위 넓히기): 언론사가 직접 내놓는 기사 목록. 막는 곳은 우회하지 않고 뺀다.
+  { group: 'news', name: '머니투데이 전체', type: 'rss', url: 'http://rss.mt.co.kr/mt_news.xml' },
+  { group: 'news', name: '서울경제 전체', type: 'rss', url: 'https://www.sedaily.com/rss/newsall' },
+  { group: 'news', name: '아시아경제 전체', type: 'rss', url: 'https://view.asiae.co.kr/rss/all.htm' },
+  { group: 'news', name: '아주경제 속보', type: 'rss', url: 'https://www.ajunews.com/rss/sokbo.xml' },
+  { group: 'news', name: '이데일리 전체', type: 'rss', url: 'http://rss.edaily.co.kr/edaily_news.xml' },
+  { group: 'news', name: '이투데이 전체', type: 'rss', url: 'https://rss.etoday.co.kr/eto/etoday_news_all.xml' },
+  { group: 'news', name: '파이낸셜뉴스 전체', type: 'rss', url: 'https://www.fnnews.com/rss/r20/fn_realnews_all.xml' },
+  { group: 'news', name: '헤럴드경제 전체', type: 'rss', url: 'https://biz.heraldcorp.com/rss/google/newsAll' },
+  { group: 'news', name: '조선비즈 전체', type: 'rss', url: 'https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml' },
+  { group: 'news', name: '매일경제 기업', type: 'rss', url: 'https://www.mk.co.kr/rss/50100032/' },
+  ...[['economy', '경제'], ['politic', '정치'], ['society', '사회'], ['international', '국제']]
+    .map(([p, n]) => ({ group: 'news', name: '세계일보 ' + n, type: 'rss', url: `https://www.segye.com/Articles/RSSList/segye_${p}.xml` })),
   ...[['politics', '정치'], ['economic', '경제'], ['society', '사회'], ['foreign', '국제']]
     .map(([p, n]) => ({ group: 'news', name: '다음 ' + n, type: 'daum', url: 'https://news.daum.net/' + p })),
 ];
