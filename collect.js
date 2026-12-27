@@ -54,7 +54,7 @@ const WMO = { 0: '맑음', 1: '대체로 맑음', 2: '구름 조금', 3: '흐림
 
 const PER_SOURCE = { car: 60, news: 200 };   // 시험용: 08:23에 켜도 07:41 이전 기사가 남도록 늘림(원래 40)
 //   // 소스당 최대 건수 (나머지 그룹은 car 기준)
-const SUMMARY_LEN = 120;                     // 요약 글자 수 (종합은 아래에서 60자로 더 줄임)
+const SUMMARY_LEN = 300;                     // 요약 글자 수 (종합은 아래에서 60자로 더 줄임)
 
 // ---- 시각 (모두 한국시간 문자열 'YYYY-MM-DD HH:MM') ----
 const kst = ms => new Date(ms + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
@@ -154,7 +154,7 @@ async function collectSource(src, since) {
     // 날짜를 모르는 항목은 남기고, 날짜만 아는 항목(YYYY-MM-DD)은 날짜로 비교
     const items = all.filter(x => !x.published || x.published >= (x.published.length === 10 ? since.slice(0, 10) : since))
       .slice(0, PER_SOURCE[src.group] || PER_SOURCE.car)
-      .map(x => ({ group: src.group, source: src.name, ...x, summary: src.group === 'news' ? cut(x.summary.replace(/…$/, ''), 60) : x.summary }));
+      .map(x => ({ group: src.group, source: src.name, ...x, summary: x.summary   /* 시험용: 고른 기사만 자세히 보므로 종합도 줄이지 않음(원래 60자) */ }));
     rec.count = items.length;
     return { rec, items };
   } catch (e) {
