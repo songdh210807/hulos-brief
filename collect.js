@@ -52,7 +52,8 @@ const WMO = { 0: '맑음', 1: '대체로 맑음', 2: '구름 조금', 3: '흐림
   56: '어는 이슬비', 57: '어는 이슬비', 61: '약한 비', 63: '비', 65: '강한 비', 66: '어는 비', 67: '어는 비', 71: '약한 눈', 73: '눈', 75: '강한 눈',
   77: '싸락눈', 80: '소나기', 81: '소나기', 82: '강한 소나기', 85: '눈 소나기', 86: '강한 눈 소나기', 95: '뇌우', 96: '우박 동반 뇌우', 99: '우박 동반 뇌우' };
 
-const PER_SOURCE = { car: 60, news: 40 };   // 소스당 최대 건수 (나머지 그룹은 car 기준)
+const PER_SOURCE = { car: 60, news: 200 };   // 시험용: 08:23에 켜도 07:41 이전 기사가 남도록 늘림(원래 40)
+//   // 소스당 최대 건수 (나머지 그룹은 car 기준)
 const SUMMARY_LEN = 120;                     // 요약 글자 수 (종합은 아래에서 60자로 더 줄임)
 
 // ---- 시각 (모두 한국시간 문자열 'YYYY-MM-DD HH:MM') ----
@@ -189,7 +190,7 @@ async function weather() {
   const seen = new Set();
   const items = [];
   for (const r of results) for (const x of r.items) {
-    const key = x.link.replace(/^https?:\/\/(www\.|m\.)?/, '').replace(/[?#].*$/, m => (/no=|key=|id=|idxno=/.test(m) ? m : ''));
+    const key = x.link.replace(/^https?:\/\/(www\.|m\.)?/, '').replace(/[?#].*$/, m => (/no=|key=|id=|idxno=/i.test(m) ? m : ''));
     if (seen.has(key)) continue;
     seen.add(key);
     items.push(x);
